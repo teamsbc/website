@@ -37,6 +37,8 @@ ou écrire l’image sur le support de stockage de votre appareil. Consultez la
 [configuration initiale](https://handbook.teamsbc.org/getting-started/provisioning.html)
 pour configurer le système au premier démarrage ou préparer une image à l’avance.
 
+Pour un appareil sans console locale, consultez la [configuration hors ligne](https://handbook.teamsbc.org/getting-started/provisioning.html#offline-provisioning) dans le manuel en anglais avant d’écrire l’image.
+
 Si votre appareil ne figure pas dans la liste, TeamSBC ne produit actuellement
 pas d’image pour celui-ci. Vous pouvez [demander sa prise en charge](https://github.com/teamsbc/distribution/issues)
 ou [rejoindre la communauté](https://handbook.teamsbc.org/preface/community.html).

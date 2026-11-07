@@ -43,6 +43,8 @@ für den Systemstart, die Verwaltung von Diensten und Benutzern sowie die
 Netzwerkkonfiguration. Diese Entscheidungen unterstützen ein kleines,
 integriertes System auf Basis von Upstream-Projekten.
 
+Mehr über die [Unterschiede zu Fedora](https://handbook.teamsbc.org/getting-started/introduction.html#differences-with-fedora) erfährst du im englischsprachigen Handbuch.
+
 ## Das Projekt erkunden und mitwirken {#explore-and-contribute}
 
 TeamSBC ist experimentell und befindet sich mitten in der Entwicklung. Es richtet

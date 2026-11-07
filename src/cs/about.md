@@ -39,6 +39,8 @@ TeamSBC upřednostňuje funkce systemd tam, kde se hodí, včetně nástrojů pr
 spouštění systému, správu služeb a uživatelů a konfiguraci sítí. Tyto volby
 podporují malý, integrovaný systém postavený na upstreamových projektech.
 
+Více o [rozdílech oproti Fedoře](https://handbook.teamsbc.org/getting-started/introduction.html#differences-with-fedora) najdete v anglické příručce.
+
 ## Prozkoumejte projekt a zapojte se {#explore-and-contribute}
 
 TeamSBC je experimentální a intenzivně se vyvíjí. Je určen lidem, kteří chtějí

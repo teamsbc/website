@@ -28,11 +28,15 @@ a aktualizaci packages na běžícím systému. Obě varianty sdílejí celkovou
 a myšlenky TeamSBC, ale Lhotse umožňuje vyzkoušet TeamSBC Linux bez nutnosti učit
 se nový způsob práce.
 
+Porovnejte varianty a vyberte si v [anglické příručce](https://handbook.teamsbc.org/getting-started/variants.html).
+
 ## Je TeamSBC připraven k každodennímu používání? {#is-teamsbc-ready-for-everyday-use}
 
 TeamSBC je experimentální a zatím není připraven k běžnému používání. Počítejte
 s nedokončenými funkcemi a dokumentací. V současnosti se hodí k průzkumu,
 testování a vývoji.
+
+Co můžete očekávat, popisuje stránka o [cílové skupině](https://handbook.teamsbc.org/preface/intended-audience.html) v anglické příručce.
 
 ## Na kterých zařízeních jej mohu používat? {#which-devices-can-i-run-it-on}
 
@@ -49,12 +53,9 @@ a [počáteční nastavení](https://handbook.teamsbc.org/getting-started/provis
 
 ## Mohu TeamSBC přizpůsobit? {#can-i-customize-teamsbc}
 
-Ano. U modelu cohesive Linux jsou rozhodnutí o tom, co patří do operačního systému,
-součástí sestavování obrazu. Podívejte se na
-[průvodce přizpůsobením obrazů](https://handbook.teamsbc.org/customization/build-your-own.html)
-v příručce.
+Ano. Makalu nabízí volitelné aplikace jako [systémová rozšíření](https://handbook.teamsbc.org/maintenance/makalu/applications.html). Můžete také sestavit obraz s vlastním softwarem a konfigurací; anglická příručka obsahuje [úvod do vlastních obrazů](https://handbook.teamsbc.org/customization/build-your-own.html), který se zatím připravuje.
 
-Lhotse podporuje změny prostřednictvím správy packages na běžícím systému.
+Lhotse umožňuje měnit běžící systém pomocí správy balíčků. Viz [aplikace v Lhotse](https://handbook.teamsbc.org/maintenance/lhotse/applications.html) v anglické příručce.
 
 ## Jak mohu pomoci? {#how-can-i-help}
 

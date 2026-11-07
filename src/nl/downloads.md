@@ -38,6 +38,8 @@ Lees over [de initiële inrichting](https://handbook.teamsbc.org/getting-started
 om het systeem bij de eerste start in te stellen of een image vooraf voor te
 bereiden.
 
+Gebruik je een apparaat zonder lokale console? Bekijk dan de [offline inrichting](https://handbook.teamsbc.org/getting-started/provisioning.html#offline-provisioning) in het Engelstalige handboek voordat je de image schrijft.
+
 Staat jouw apparaat er niet bij? Dan maakt TeamSBC er op dit moment geen images
 voor. Je kunt [ondersteuning voor je apparaat aanvragen](https://github.com/teamsbc/distribution/issues)
 of je [aansluiten bij de community](https://handbook.teamsbc.org/preface/community.html).

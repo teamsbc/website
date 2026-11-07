@@ -35,6 +35,8 @@ to unpack your image and prepare a virtual machine or write it to your device's
 storage. See [provisioning](https://handbook.teamsbc.org/getting-started/provisioning.html)
 for first-boot setup or preparing an image ahead of time.
 
+For a device without a local console, see [offline provisioning](https://handbook.teamsbc.org/getting-started/provisioning.html#offline-provisioning) before writing the image.
+
 If your device is not listed, TeamSBC does not currently produce images for it.
 You can [request device support](https://github.com/teamsbc/distribution/issues)
 or [join the community](https://handbook.teamsbc.org/preface/community.html).

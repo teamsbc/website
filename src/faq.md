@@ -27,11 +27,15 @@ versioned image. Lhotse uses `dnf` to install, remove, and update packages on th
 running system. Both share TeamSBC's overall configuration and ideas but the
 latter allows you to try out TeamSBC Linux without having to learn a new idiom.
 
+Compare the variants and choose one in the [handbook](https://handbook.teamsbc.org/getting-started/variants.html).
+
 ## Is TeamSBC ready for everyday use?
 
 TeamSBC is experimental and not ready for general usage. Expect unfinished
 features and documentation. It is currently useful for exploration, testing, and
 development.
+
+See the handbook’s [intended audience](https://handbook.teamsbc.org/preface/intended-audience.html) page for what to expect.
 
 ## Which devices can I run it on?
 
@@ -47,12 +51,9 @@ and [provisioning](https://handbook.teamsbc.org/getting-started/provisioning.htm
 
 ## Can I customize TeamSBC?
 
-Yes. For the cohesive model,
-choices about what belongs in the operating system become part of building the
-image. See the handbook's
-[image customization guide](https://handbook.teamsbc.org/customization/build-your-own.html).
+Yes. Makalu offers optional applications as [system extensions](https://handbook.teamsbc.org/maintenance/makalu/applications.html). You can also build an image with your own software and configuration; the handbook has an [introduction to custom images](https://handbook.teamsbc.org/customization/build-your-own.html), which is a work in progress.
 
-Lhotse supports changes through package management on a running system. 
+Lhotse supports changes through package management on the running system. See [applications on Lhotse](https://handbook.teamsbc.org/maintenance/lhotse/applications.html).
 
 ## How can I help?
 

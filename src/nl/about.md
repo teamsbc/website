@@ -44,6 +44,8 @@ zoals hulpmiddelen voor het opstarten, het beheren van diensten en gebruikers,
 en het configureren van netwerken. Deze keuzes ondersteunen een klein,
 geïntegreerd systeem op basis van upstreamprojecten.
 
+Lees meer over de [verschillen met Fedora](https://handbook.teamsbc.org/getting-started/introduction.html#differences-with-fedora) in het Engelstalige handboek.
+
 ## Ontdek het project en draag bij {#explore-and-contribute}
 
 TeamSBC is experimenteel en volop in ontwikkeling. Het is bedoeld voor mensen

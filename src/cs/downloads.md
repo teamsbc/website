@@ -37,6 +37,8 @@ nebo zapsat obraz na úložiště zařízení. Informace o nastavení při prvn�
 nebo přípravě obrazu předem najdete v kapitole o
 [počátečním nastavení](https://handbook.teamsbc.org/getting-started/provisioning.html).
 
+U zařízení bez místní konzole si před zápisem obrazu přečtěte o [offline nastavení](https://handbook.teamsbc.org/getting-started/provisioning.html#offline-provisioning) v anglické příručce.
+
 Pokud vaše zařízení není v seznamu, TeamSBC pro něj v současnosti nevytváří obrazy.
 Můžete [požádat o podporu zařízení](https://github.com/teamsbc/distribution/issues)
 nebo se [připojit ke komunitě](https://handbook.teamsbc.org/preface/community.html).

@@ -30,11 +30,15 @@ installer, supprimer et mettre à jour les packages sur le système en cours
 d’exécution. Les deux partagent la configuration générale et les idées de TeamSBC,
 mais Lhotse permet d’essayer TeamSBC Linux sans apprendre une nouvelle façon de travailler.
 
+Comparez les variantes et choisissez-en une dans le [manuel en anglais](https://handbook.teamsbc.org/getting-started/variants.html).
+
 ## TeamSBC est-il prêt pour un usage quotidien ? {#is-teamsbc-ready-for-everyday-use}
 
 TeamSBC est expérimental et n’est pas encore prêt pour une utilisation générale.
 Attendez-vous à des fonctionnalités et à une documentation inachevées. Il est
 actuellement utile pour l’exploration, les tests et le développement.
+
+Pour savoir à quoi vous attendre, consultez la page sur le [public visé](https://handbook.teamsbc.org/preface/intended-audience.html) dans le manuel en anglais.
 
 ## Sur quels appareils puis-je l’utiliser ? {#which-devices-can-i-run-it-on}
 
@@ -52,12 +56,9 @@ et la [configuration initiale](https://handbook.teamsbc.org/getting-started/prov
 
 ## Puis-je personnaliser TeamSBC ? {#can-i-customize-teamsbc}
 
-Oui. Avec le modèle de cohesive Linux, les choix concernant le contenu du système
-d’exploitation font partie de la construction de l’image. Consultez le
-[guide de personnalisation des images](https://handbook.teamsbc.org/customization/build-your-own.html)
-dans le manuel.
+Oui. Makalu propose des applications facultatives sous forme d’[extensions système](https://handbook.teamsbc.org/maintenance/makalu/applications.html). Vous pouvez aussi construire une image avec vos propres logiciels et votre configuration ; le manuel en anglais propose une [introduction aux images personnalisées](https://handbook.teamsbc.org/customization/build-your-own.html), encore en cours de rédaction.
 
-Lhotse permet des modifications par la gestion des packages sur un système en cours d’exécution.
+Lhotse permet de modifier le système en cours d’exécution grâce à la gestion des paquets. Consultez les [applications sur Lhotse](https://handbook.teamsbc.org/maintenance/lhotse/applications.html) dans le manuel en anglais.
 
 ## Comment puis-je aider ? {#how-can-i-help}
 

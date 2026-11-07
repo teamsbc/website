@@ -43,6 +43,8 @@ las herramientas para el arranque, la gestión de servicios y usuarios y la
 configuración de redes. Estas decisiones apoyan un sistema pequeño e integrado
 construido sobre proyectos upstream.
 
+El manual en inglés explica las [diferencias con Fedora](https://handbook.teamsbc.org/getting-started/introduction.html#differences-with-fedora).
+
 ## Explora el proyecto y contribuye {#explore-and-contribute}
 
 TeamSBC es experimental y está en pleno desarrollo. Está pensado para quienes

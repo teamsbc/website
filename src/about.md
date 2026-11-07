@@ -39,6 +39,8 @@ TeamSBC prefers systemd functionality where it fits, including tools for booting
 managing services and users, and configuring networking. These choices support
 a small, integrated system built on upstream projects.
 
+Read more about the [differences from Fedora](https://handbook.teamsbc.org/getting-started/introduction.html#differences-with-fedora) in the handbook.
+
 ## Explore and contribute
 
 TeamSBC is experimental and very in development. It is intended for people who want

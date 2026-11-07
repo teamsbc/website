@@ -37,6 +37,8 @@ Maschine vorzubereiten oder das Abbild auf den Speicher deines Geräts zu schrei
 Unter [Ersteinrichtung](https://handbook.teamsbc.org/getting-started/provisioning.html)
 erfährst du, wie du das System beim ersten Start einrichtest oder ein Abbild vorab vorbereitest.
 
+Für ein Gerät ohne lokale Konsole lies vor dem Schreiben des Abbilds die [Offline-Ersteinrichtung](https://handbook.teamsbc.org/getting-started/provisioning.html#offline-provisioning) im englischsprachigen Handbuch.
+
 Wenn dein Gerät nicht aufgeführt ist, erstellt TeamSBC derzeit keine Abbilder
 dafür. Du kannst [Unterstützung für dein Gerät anfragen](https://github.com/teamsbc/distribution/issues)
 oder [der Community beitreten](https://handbook.teamsbc.org/preface/community.html).

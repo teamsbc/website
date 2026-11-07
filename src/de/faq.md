@@ -28,11 +28,15 @@ auf dem laufenden System zu installieren, zu entfernen und zu aktualisieren.
 Beide teilen die allgemeine Konfiguration und die Ideen von TeamSBC. Mit Lhotse
 kannst du TeamSBC Linux ausprobieren, ohne eine neue Arbeitsweise lernen zu müssen.
 
+Vergleiche die Varianten und wähle eine im [englischsprachigen Handbuch](https://handbook.teamsbc.org/getting-started/variants.html).
+
 ## Ist TeamSBC bereit für den täglichen Einsatz? {#is-teamsbc-ready-for-everyday-use}
 
 TeamSBC ist experimentell und noch nicht für den allgemeinen Einsatz bereit.
 Rechne mit unfertigen Funktionen und unvollständiger Dokumentation. Derzeit eignet
 es sich zum Erkunden, Testen und Entwickeln.
+
+Was dich erwartet, erfährst du auf der Seite zur [Zielgruppe](https://handbook.teamsbc.org/preface/intended-audience.html) im englischsprachigen Handbuch.
 
 ## Auf welchen Geräten kann ich es verwenden? {#which-devices-can-i-run-it-on}
 
@@ -49,12 +53,9 @@ und die [Ersteinrichtung](https://handbook.teamsbc.org/getting-started/provision
 
 ## Kann ich TeamSBC anpassen? {#can-i-customize-teamsbc}
 
-Ja. Beim Modell von cohesive Linux werden die Entscheidungen darüber, was zum
-Betriebssystem gehört, Teil der Erstellung des Abbilds. Siehe die
-[Anleitung zur Anpassung von Abbildern](https://handbook.teamsbc.org/customization/build-your-own.html)
-im Handbuch.
+Ja. Makalu bietet optionale Anwendungen als [Systemerweiterungen](https://handbook.teamsbc.org/maintenance/makalu/applications.html). Du kannst auch ein Abbild mit eigener Software und Konfiguration erstellen; das englischsprachige Handbuch enthält eine noch unfertige [Einführung in angepasste Abbilder](https://handbook.teamsbc.org/customization/build-your-own.html).
 
-Lhotse unterstützt Änderungen über die Verwaltung von packages auf einem laufenden System.
+Bei Lhotse kannst du das laufende System über die Paketverwaltung ändern. Siehe [Anwendungen auf Lhotse](https://handbook.teamsbc.org/maintenance/lhotse/applications.html) im englischsprachigen Handbuch.
 
 ## Wie kann ich helfen? {#how-can-i-help}
 

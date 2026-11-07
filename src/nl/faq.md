@@ -29,11 +29,15 @@ te werken. Beide delen de algemene configuratie en ideeën van TeamSBC, maar
 met Lhotse kun je TeamSBC Linux uitproberen zonder een nieuwe werkwijze te
 hoeven leren.
 
+Vergelijk de varianten en kies er een in het [Engelstalige handboek](https://handbook.teamsbc.org/getting-started/variants.html).
+
 ## Is TeamSBC klaar voor dagelijks gebruik? {#is-teamsbc-ready-for-everyday-use}
 
 TeamSBC is experimenteel en nog niet klaar voor algemeen gebruik. Houd rekening
 met onvoltooide functies en documentatie. Het is op dit moment geschikt om te
 verkennen, te testen en te ontwikkelen.
+
+Lees wat je kunt verwachten op de pagina over de [doelgroep](https://handbook.teamsbc.org/preface/intended-audience.html) in het Engelstalige handboek.
 
 ## Op welke apparaten kan ik het gebruiken? {#which-devices-can-i-run-it-on}
 
@@ -50,12 +54,9 @@ en [de initiële inrichting](https://handbook.teamsbc.org/getting-started/provis
 
 ## Kan ik TeamSBC aanpassen? {#can-i-customize-teamsbc}
 
-Ja. Bij het model van cohesive Linux maak je de keuzes over wat er in het
-besturingssysteem hoort tijdens het bouwen van de image. Zie de
-[handleiding voor het aanpassen van images](https://handbook.teamsbc.org/customization/build-your-own.html)
-in het handboek.
+Ja. Makalu biedt optionele toepassingen als [systeemextensies](https://handbook.teamsbc.org/maintenance/makalu/applications.html). Je kunt ook een image bouwen met eigen software en configuratie; het Engelstalige handboek bevat een [inleiding over aangepaste images](https://handbook.teamsbc.org/customization/build-your-own.html), die nog in ontwikkeling is.
 
-Lhotse ondersteunt aanpassingen via het beheer van packages op een draaiend systeem.
+Bij Lhotse kun je het draaiende systeem aanpassen via pakketbeheer. Zie [toepassingen op Lhotse](https://handbook.teamsbc.org/maintenance/lhotse/applications.html) in het Engelstalige handboek.
 
 ## Hoe kan ik helpen? {#how-can-i-help}
 

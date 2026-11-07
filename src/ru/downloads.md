@@ -37,6 +37,8 @@ TeamSBC предоставляет образы для Raspberry Pi 4, Raspberry
 [первоначальной настройке](https://handbook.teamsbc.org/getting-started/provisioning.html)
 описывает настройку при первом запуске и предварительную подготовку образа.
 
+Если у устройства нет локальной консоли, перед записью образа прочитайте об [автономной настройке](https://handbook.teamsbc.org/getting-started/provisioning.html#offline-provisioning) в англоязычном руководстве.
+
 Если вашего устройства нет в списке, TeamSBC пока не выпускает для него образы.
 Вы можете [запросить поддержку устройства](https://github.com/teamsbc/distribution/issues)
 или [присоединиться к сообществу](https://handbook.teamsbc.org/preface/community.html).

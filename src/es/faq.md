@@ -29,11 +29,15 @@ instalar, eliminar y actualizar packages en el sistema en ejecución. Ambos
 comparten la configuración general y las ideas de TeamSBC, pero Lhotse te permite
 probar TeamSBC Linux sin aprender una nueva forma de trabajar.
 
+Compara las variantes y elige una en el [manual en inglés](https://handbook.teamsbc.org/getting-started/variants.html).
+
 ## ¿Está TeamSBC listo para el uso diario? {#is-teamsbc-ready-for-everyday-use}
 
 TeamSBC es experimental y aún no está listo para un uso general. Encontrarás
 funciones y documentación sin terminar. Actualmente es útil para explorar,
 probar y desarrollar.
+
+Consulta la página sobre el [público destinatario](https://handbook.teamsbc.org/preface/intended-audience.html) del manual en inglés para saber qué esperar.
 
 ## ¿En qué dispositivos puedo utilizarlo? {#which-devices-can-i-run-it-on}
 
@@ -50,12 +54,9 @@ y la [configuración inicial](https://handbook.teamsbc.org/getting-started/provi
 
 ## ¿Puedo personalizar TeamSBC? {#can-i-customize-teamsbc}
 
-Sí. En el modelo de cohesive Linux, las decisiones sobre qué forma parte del
-sistema operativo se toman durante la construcción de la imagen. Consulta la
-[guía de personalización de imágenes](https://handbook.teamsbc.org/customization/build-your-own.html)
-en el manual.
+Sí. Makalu ofrece aplicaciones opcionales como [extensiones del sistema](https://handbook.teamsbc.org/maintenance/makalu/applications.html). También puedes crear una imagen con tu propio software y configuración; el manual en inglés incluye una [introducción a las imágenes personalizadas](https://handbook.teamsbc.org/customization/build-your-own.html), aún en elaboración.
 
-Lhotse permite realizar cambios mediante la gestión de packages en un sistema en ejecución.
+Lhotse permite cambiar el sistema en ejecución mediante la gestión de paquetes. Consulta [aplicaciones en Lhotse](https://handbook.teamsbc.org/maintenance/lhotse/applications.html) en el manual en inglés.
 
 ## ¿Cómo puedo ayudar? {#how-can-i-help}
 

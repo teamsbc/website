@@ -44,6 +44,8 @@ notamment pour le démarrage, la gestion des services et des utilisateurs et la
 configuration du réseau. Ces choix soutiennent un petit
 système intégré, construit à partir de projets en amont.
 
+Le manuel en anglais présente les [différences avec Fedora](https://handbook.teamsbc.org/getting-started/introduction.html#differences-with-fedora).
+
 ## Découvrir le projet et contribuer {#explore-and-contribute}
 
 TeamSBC est expérimental et en plein développement. Il s’adresse aux personnes
