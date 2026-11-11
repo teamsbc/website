@@ -1,6 +1,6 @@
 ---
 title: Časté dotazy
-description: Časté dotazy o TeamSBC, cohesive Linux, variantách a prvních krocích.
+description: Časté dotazy o TeamSBC, cohesive Linux a prvních krocích.
 ---
 
 # Časté dotazy {#faq}
@@ -19,16 +19,6 @@ model aktualizací nahrazuje tento obraz jako jednu jednotku. Možná jste se
 setkali také s označením „atomický Linux“ nebo „neměnný Linux“. TeamSBC
 upřednostňuje slovo „cohesive“, protože systém není *zcela* jedinou jednotkou
 a není ani *zcela* neměnný.
-
-## Jak se liší Makalu a Lhotse? {#how-do-makalu-and-lhotse-differ}
-
-Makalu sleduje přístup cohesive Linux, při kterém se operační systém udržuje
-jako obraz s vlastním číslem verze. Lhotse používá `dnf` k instalaci, odstraňování
-a aktualizaci packages na běžícím systému. Obě varianty sdílejí celkovou konfiguraci
-a myšlenky TeamSBC, ale Lhotse umožňuje vyzkoušet TeamSBC Linux bez nutnosti učit
-se nový způsob práce.
-
-Porovnejte varianty a vyberte si v [anglické příručce](https://handbook.teamsbc.org/getting-started/variants.html).
 
 ## Je TeamSBC připraven k každodennímu používání? {#is-teamsbc-ready-for-everyday-use}
 
@@ -54,8 +44,6 @@ a [počáteční nastavení](https://handbook.teamsbc.org/getting-started/provis
 ## Mohu TeamSBC přizpůsobit? {#can-i-customize-teamsbc}
 
 Ano. Makalu nabízí volitelné aplikace jako [systémová rozšíření](https://handbook.teamsbc.org/maintenance/makalu/applications.html). Můžete také sestavit obraz s vlastním softwarem a konfigurací; anglická příručka obsahuje [úvod do vlastních obrazů](https://handbook.teamsbc.org/customization/build-your-own.html), který se zatím připravuje.
-
-Lhotse umožňuje měnit běžící systém pomocí správy balíčků. Viz [aplikace v Lhotse](https://handbook.teamsbc.org/maintenance/lhotse/applications.html) v anglické příručce.
 
 ## Jak mohu pomoci? {#how-can-i-help}
 

@@ -25,10 +25,7 @@ Tento návrh určuje směr vývoje projektu. Spojuje vytváření obrazů, spou�
 počáteční nastavení a údržbu do jednoho celku. Výsledkem je systém, jehož
 součásti se sestavují společně, pasují k sobě a aktualizují se společně.
 
-**Makalu** je varianta, která implementuje tento model cohesive Linux. Nabízíme
-také **Lhotse**, variantu založenou na packages pro ty, kteří chtějí jednodušší
-přechod nebo chtějí vyzkoušet naše packages a konfiguraci, aniž by se museli
-učit nový způsob práce.
+**Makalu** je varianta TeamSBC, která implementuje tento model cohesive Linux.
 
 ## Postaveno na Fedora Linux a systemd {#built-on-fedora-linux-and-systemd}
 

@@ -28,10 +28,7 @@ maken van images, het opstarten, de initiële inrichting en het onderhoud samen
 in één geheel. Het resultaat is een systeem waarvan de onderdelen samen worden
 gebouwd, op elkaar aansluiten en samen worden bijgewerkt.
 
-**Makalu** is de variant die dit model van cohesive Linux implementeert. We bieden ook
-**Lhotse** aan, een variant op basis van packages. Die is bedoeld voor wie
-een eenvoudigere overstap wil, of onze packages en configuratie wil testen
-zonder een nieuwe werkwijze te hoeven leren.
+**Makalu** is de TeamSBC-variant die dit model van cohesive Linux implementeert.
 
 ## Gebouwd op Fedora Linux en systemd {#built-on-fedora-linux-and-systemd}
 

@@ -1,6 +1,6 @@
 ---
 title: Preguntas frecuentes
-description: Preguntas frecuentes sobre TeamSBC, cohesive Linux, las variantes y los primeros pasos.
+description: Preguntas frecuentes sobre TeamSBC, cohesive Linux y los primeros pasos.
 ---
 
 # Preguntas frecuentes {#faq}
@@ -20,16 +20,6 @@ del sistema, y el modelo de actualización previsto sustituye esa imagen como un
 sola unidad. Quizá también hayas visto los términos «Linux atómico» o «Linux
 inmutable». TeamSBC prefiere la palabra «cohesive», porque el sistema no es
 *exactamente* una sola unidad ni es *totalmente* inmutable.
-
-## ¿En qué se diferencian Makalu y Lhotse? {#how-do-makalu-and-lhotse-differ}
-
-Makalu sigue el enfoque de cohesive Linux, donde el sistema operativo se mantiene
-como una imagen con su propio número de versión. Lhotse utiliza `dnf` para
-instalar, eliminar y actualizar packages en el sistema en ejecución. Ambos
-comparten la configuración general y las ideas de TeamSBC, pero Lhotse te permite
-probar TeamSBC Linux sin aprender una nueva forma de trabajar.
-
-Compara las variantes y elige una en el [manual en inglés](https://handbook.teamsbc.org/getting-started/variants.html).
 
 ## ¿Está TeamSBC listo para el uso diario? {#is-teamsbc-ready-for-everyday-use}
 
@@ -55,8 +45,6 @@ y la [configuración inicial](https://handbook.teamsbc.org/getting-started/provi
 ## ¿Puedo personalizar TeamSBC? {#can-i-customize-teamsbc}
 
 Sí. Makalu ofrece aplicaciones opcionales como [extensiones del sistema](https://handbook.teamsbc.org/maintenance/makalu/applications.html). También puedes crear una imagen con tu propio software y configuración; el manual en inglés incluye una [introducción a las imágenes personalizadas](https://handbook.teamsbc.org/customization/build-your-own.html), aún en elaboración.
-
-Lhotse permite cambiar el sistema en ejecución mediante la gestión de paquetes. Consulta [aplicaciones en Lhotse](https://handbook.teamsbc.org/maintenance/lhotse/applications.html) en el manual en inglés.
 
 ## ¿Cómo puedo ayudar? {#how-can-i-help}
 

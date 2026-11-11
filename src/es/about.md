@@ -27,10 +27,7 @@ Este diseño guía el desarrollo del proyecto. Reúne la creación de imágenes,
 el arranque, la configuración inicial y el mantenimiento en una sola unidad,
 para obtener un sistema cuyos componentes se construyan juntos, encajen y se actualicen juntos.
 
-**Makalu** es la variante que implementa este modelo de cohesive Linux. También
-ofrecemos **Lhotse**, una variante basada en packages para quienes quieren una
-transición más sencilla o probar nuestros packages y nuestra configuración sin
-aprender una nueva forma de trabajar.
+**Makalu** es la variante de TeamSBC que implementa este modelo de cohesive Linux.
 
 ## Basado en Fedora Linux y systemd {#built-on-fedora-linux-and-systemd}
 

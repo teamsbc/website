@@ -1,6 +1,6 @@
 ---
 title: FAQ
-description: Common questions about TeamSBC, cohesive Linux, variants, and getting started.
+description: Common questions about TeamSBC, cohesive Linux, and getting started.
 ---
 
 # FAQ
@@ -19,15 +19,6 @@ intended update model replaces that image as a single unit. You might have
 also seen this be called atomic, or immutable Linux but TeamSBC prefers the
 word cohesive as it isn't *quite* a single unit and it isn't *quite* entirely
 immutable.
-
-## How do Makalu and Lhotse differ?
-
-Makalu is the cohesive approach, with the operating system maintained as a
-versioned image. Lhotse uses `dnf` to install, remove, and update packages on the
-running system. Both share TeamSBC's overall configuration and ideas but the
-latter allows you to try out TeamSBC Linux without having to learn a new idiom.
-
-Compare the variants and choose one in the [handbook](https://handbook.teamsbc.org/getting-started/variants.html).
 
 ## Is TeamSBC ready for everyday use?
 
@@ -52,8 +43,6 @@ and [provisioning](https://handbook.teamsbc.org/getting-started/provisioning.htm
 ## Can I customize TeamSBC?
 
 Yes. Makalu offers optional applications as [system extensions](https://handbook.teamsbc.org/maintenance/makalu/applications.html). You can also build an image with your own software and configuration; the handbook has an [introduction to custom images](https://handbook.teamsbc.org/customization/build-your-own.html), which is a work in progress.
-
-Lhotse supports changes through package management on the running system. See [applications on Lhotse](https://handbook.teamsbc.org/maintenance/lhotse/applications.html).
 
 ## How can I help?
 

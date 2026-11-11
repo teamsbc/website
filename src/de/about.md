@@ -27,10 +27,7 @@ von Abbildern, den Systemstart, die Ersteinrichtung und die Wartung zu einem
 Ganzen. So entsteht ein System, dessen Teile gemeinsam erstellt werden,
 zusammenpassen und gemeinsam aktualisiert werden.
 
-**Makalu** ist die Variante, die dieses Modell von cohesive Linux umsetzt.
-Daneben bieten wir **Lhotse** an, eine auf packages basierende Variante für alle,
-die einen einfacheren Umstieg möchten oder unsere packages und Konfiguration
-testen wollen, ohne eine neue Arbeitsweise zu lernen.
+**Makalu** ist die TeamSBC-Variante, die dieses Modell von cohesive Linux umsetzt.
 
 ## Auf Fedora Linux und systemd aufgebaut {#built-on-fedora-linux-and-systemd}
 

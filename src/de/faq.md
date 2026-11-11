@@ -1,6 +1,6 @@
 ---
 title: Häufige Fragen
-description: Häufige Fragen zu TeamSBC, cohesive Linux, den Varianten und den ersten Schritten.
+description: Häufige Fragen zu TeamSBC, cohesive Linux und den ersten Schritten.
 ---
 
 # Häufige Fragen {#faq}
@@ -19,16 +19,6 @@ ausgewählt. Das angestrebte Update-Modell ersetzt dieses Abbild als eine Einhei
 Vielleicht kennst du dafür auch die Begriffe „atomares Linux“ oder „unveränderliches
 Linux“. TeamSBC bevorzugt das Wort „cohesive“, weil das System nicht *ganz* eine
 einzige Einheit und auch nicht *ganz* vollständig unveränderlich ist.
-
-## Wie unterscheiden sich Makalu und Lhotse? {#how-do-makalu-and-lhotse-differ}
-
-Makalu folgt dem Ansatz von cohesive Linux, bei dem das Betriebssystem als Abbild
-mit einer eigenen Versionsnummer gepflegt wird. Lhotse verwendet `dnf`, um packages
-auf dem laufenden System zu installieren, zu entfernen und zu aktualisieren.
-Beide teilen die allgemeine Konfiguration und die Ideen von TeamSBC. Mit Lhotse
-kannst du TeamSBC Linux ausprobieren, ohne eine neue Arbeitsweise lernen zu müssen.
-
-Vergleiche die Varianten und wähle eine im [englischsprachigen Handbuch](https://handbook.teamsbc.org/getting-started/variants.html).
 
 ## Ist TeamSBC bereit für den täglichen Einsatz? {#is-teamsbc-ready-for-everyday-use}
 
@@ -54,8 +44,6 @@ und die [Ersteinrichtung](https://handbook.teamsbc.org/getting-started/provision
 ## Kann ich TeamSBC anpassen? {#can-i-customize-teamsbc}
 
 Ja. Makalu bietet optionale Anwendungen als [Systemerweiterungen](https://handbook.teamsbc.org/maintenance/makalu/applications.html). Du kannst auch ein Abbild mit eigener Software und Konfiguration erstellen; das englischsprachige Handbuch enthält eine noch unfertige [Einführung in angepasste Abbilder](https://handbook.teamsbc.org/customization/build-your-own.html).
-
-Bei Lhotse kannst du das laufende System über die Paketverwaltung ändern. Siehe [Anwendungen auf Lhotse](https://handbook.teamsbc.org/maintenance/lhotse/applications.html) im englischsprachigen Handbuch.
 
 ## Wie kann ich helfen? {#how-can-i-help}
 

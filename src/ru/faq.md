@@ -1,6 +1,6 @@
 ---
 title: Частые вопросы
-description: Частые вопросы о TeamSBC, cohesive Linux, вариантах системы и начале работы.
+description: Частые вопросы о TeamSBC, cohesive Linux и начале работы.
 ---
 
 # Частые вопросы {#faq}
@@ -21,16 +21,6 @@ TeamSBC — небольшой Fedora Remix для одноплатных ком
 «atomic» или «immutable Linux». TeamSBC предпочитает слово «cohesive»,
 поскольку система не *совсем* является единым целым и не *полностью*
 неизменяема.
-
-## Чем отличаются Makalu и Lhotse? {#how-do-makalu-and-lhotse-differ}
-
-Makalu следует подходу cohesive Linux: операционная система обслуживается
-как образ с собственным номером версии. Lhotse использует `dnf` для установки,
-удаления и обновления packages в работающей системе. Оба варианта разделяют
-общие настройки и идеи TeamSBC, но Lhotse позволяет попробовать TeamSBC Linux,
-не осваивая новый подход.
-
-Сравните варианты и выберите подходящий в [англоязычном руководстве](https://handbook.teamsbc.org/getting-started/variants.html).
 
 ## Готов ли TeamSBC к повседневному использованию? {#is-teamsbc-ready-for-everyday-use}
 
@@ -56,8 +46,6 @@ TeamSBC — экспериментальная система, ещё не го�
 ## Можно ли настроить TeamSBC под себя? {#can-i-customize-teamsbc}
 
 Да. Makalu предлагает дополнительные приложения в виде [системных расширений](https://handbook.teamsbc.org/maintenance/makalu/applications.html). Вы также можете собрать образ со своим набором программ и настройками; в англоязычном руководстве есть [введение в создание собственных образов](https://handbook.teamsbc.org/customization/build-your-own.html), которое пока дорабатывается.
-
-В Lhotse можно изменять работающую систему с помощью управления пакетами. См. раздел [о приложениях в Lhotse](https://handbook.teamsbc.org/maintenance/lhotse/applications.html) в англоязычном руководстве.
 
 ## Как помочь проекту? {#how-can-i-help}
 

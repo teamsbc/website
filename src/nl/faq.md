@@ -1,6 +1,6 @@
 ---
 title: Veelgestelde vragen
-description: Veelgestelde vragen over TeamSBC, cohesive Linux, de varianten en hoe je aan de slag gaat.
+description: Veelgestelde vragen over TeamSBC, cohesive Linux en hoe je aan de slag gaat.
 ---
 
 # Veelgestelde vragen {#faq}
@@ -19,17 +19,6 @@ systeemimage wordt gebouwd. Het beoogde updatemodel vervangt die image als
 één geheel. Je hebt misschien ook de termen 'atomic' of 'immutable Linux'
 gezien. TeamSBC geeft de voorkeur aan 'cohesive', omdat het systeem niet
 *helemaal* één eenheid is en ook niet *helemaal* onveranderlijk.
-
-## Wat is het verschil tussen Makalu en Lhotse? {#how-do-makalu-and-lhotse-differ}
-
-Makalu volgt de aanpak van cohesive Linux, waarbij het besturingssysteem wordt
-onderhouden als een image met een eigen versienummer. Lhotse gebruikt `dnf`
-om packages op het draaiende systeem te installeren, te verwijderen en bij
-te werken. Beide delen de algemene configuratie en ideeën van TeamSBC, maar
-met Lhotse kun je TeamSBC Linux uitproberen zonder een nieuwe werkwijze te
-hoeven leren.
-
-Vergelijk de varianten en kies er een in het [Engelstalige handboek](https://handbook.teamsbc.org/getting-started/variants.html).
 
 ## Is TeamSBC klaar voor dagelijks gebruik? {#is-teamsbc-ready-for-everyday-use}
 
@@ -55,8 +44,6 @@ en [de initiële inrichting](https://handbook.teamsbc.org/getting-started/provis
 ## Kan ik TeamSBC aanpassen? {#can-i-customize-teamsbc}
 
 Ja. Makalu biedt optionele toepassingen als [systeemextensies](https://handbook.teamsbc.org/maintenance/makalu/applications.html). Je kunt ook een image bouwen met eigen software en configuratie; het Engelstalige handboek bevat een [inleiding over aangepaste images](https://handbook.teamsbc.org/customization/build-your-own.html), die nog in ontwikkeling is.
-
-Bij Lhotse kun je het draaiende systeem aanpassen via pakketbeheer. Zie [toepassingen op Lhotse](https://handbook.teamsbc.org/maintenance/lhotse/applications.html) in het Engelstalige handboek.
 
 ## Hoe kan ik helpen? {#how-can-i-help}
 

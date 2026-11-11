@@ -25,9 +25,7 @@ This design guides the project's development. It puts image creation, booting,
 provisioning, and maintenance into a single unit, so the result is a system
 whose parts build together, fit together, and update together.
 
-**Makalu** is the variant implementing this cohesive model. We also offer the
-**Lhotse** variant which is package-based for those who want an easier transition
-or want to test our packages and configuration without learning a new idiom.
+**Makalu** is the TeamSBC variant implementing this cohesive model.
 
 ## Built on Fedora Linux and systemd
 

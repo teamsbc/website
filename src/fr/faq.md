@@ -1,6 +1,6 @@
 ---
 title: FAQ
-description: Questions courantes sur TeamSBC, cohesive Linux, les variantes et les premiers pas.
+description: Questions courantes sur TeamSBC, cohesive Linux et les premiers pas.
 ---
 
 # FAQ {#faq}
@@ -21,16 +21,6 @@ cette image en une seule opération. Vous avez peut-être aussi rencontré les t
 « Linux atomique » ou « Linux immuable ». TeamSBC préfère le terme « cohesive »,
 car le système n’est pas *tout à fait* une seule unité et n’est pas *tout à fait*
 entièrement immuable.
-
-## Quelle est la différence entre Makalu et Lhotse ? {#how-do-makalu-and-lhotse-differ}
-
-Makalu suit l’approche de cohesive Linux, où le système d’exploitation est maintenu
-sous la forme d’une image dotée d’un numéro de version. Lhotse utilise `dnf` pour
-installer, supprimer et mettre à jour les packages sur le système en cours
-d’exécution. Les deux partagent la configuration générale et les idées de TeamSBC,
-mais Lhotse permet d’essayer TeamSBC Linux sans apprendre une nouvelle façon de travailler.
-
-Comparez les variantes et choisissez-en une dans le [manuel en anglais](https://handbook.teamsbc.org/getting-started/variants.html).
 
 ## TeamSBC est-il prêt pour un usage quotidien ? {#is-teamsbc-ready-for-everyday-use}
 
@@ -57,8 +47,6 @@ et la [configuration initiale](https://handbook.teamsbc.org/getting-started/prov
 ## Puis-je personnaliser TeamSBC ? {#can-i-customize-teamsbc}
 
 Oui. Makalu propose des applications facultatives sous forme d’[extensions système](https://handbook.teamsbc.org/maintenance/makalu/applications.html). Vous pouvez aussi construire une image avec vos propres logiciels et votre configuration ; le manuel en anglais propose une [introduction aux images personnalisées](https://handbook.teamsbc.org/customization/build-your-own.html), encore en cours de rédaction.
-
-Lhotse permet de modifier le système en cours d’exécution grâce à la gestion des paquets. Consultez les [applications sur Lhotse](https://handbook.teamsbc.org/maintenance/lhotse/applications.html) dans le manuel en anglais.
 
 ## Comment puis-je aider ? {#how-can-i-help}
 

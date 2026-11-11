@@ -5,25 +5,19 @@ description: Lade TeamSBC-Abbilder für unterstützte Platinen und virtuelle Mas
 
 # Downloads {#downloads}
 
-TeamSBC stellt Abbilder für Raspberry Pi 4, Raspberry Pi 5 und virtuelle Maschinen
-bereit. Wähle unten eine Platine oder virtuelle Maschine und ihre Architektur aus.
-Lade anschließend ein Abbild der Variante herunter, die du verwenden möchtest.
-
-[Makalu](https://handbook.teamsbc.org/getting-started/variants.html#makalu) ist die
-Variante für cohesive Linux.
-[Lhotse](https://handbook.teamsbc.org/getting-started/variants.html#lhotse)
-wird über die Verwaltung von packages gepflegt.
+TeamSBC bietet Abbilder für Raspberry Pi 4, Raspberry Pi 5 und virtuelle Maschinen.
+Wähle unten eine Platine oder virtuelle Maschine und deren Architektur aus.
 
 ## Unterstützte Platinen und virtuelle Maschinen {#supported-boards-and-virtual-machines}
 
 Die folgenden Links öffnen die Downloadverzeichnisse für experimentelle TeamSBC-46-Abbilder.
 
-| Platine / virtuelle Maschine | Architektur | Lhotse | Makalu |
-| --- | --- | --- | --- |
-| Raspberry Pi 4 | ARM64 (`aarch64`) | [Herunterladen](https://artifacts.teamsbc.net/main/46/aarch64/teamsbc-lhotse-rpi4/index.html) | [Herunterladen](https://artifacts.teamsbc.net/main/46/aarch64/teamsbc-makalu-rpi4/index.html) |
-| Raspberry Pi 5 | ARM64 (`aarch64`) | [Herunterladen](https://artifacts.teamsbc.net/main/46/aarch64/teamsbc-lhotse-rpi5/index.html) | [Herunterladen](https://artifacts.teamsbc.net/main/46/aarch64/teamsbc-makalu-rpi5/index.html) |
-| Virtuelle Maschine | x86-64 (`x86_64`) | [Herunterladen](https://artifacts.teamsbc.net/main/46/x86_64/teamsbc-lhotse-virt/index.html) | [Herunterladen](https://artifacts.teamsbc.net/main/46/x86_64/teamsbc-makalu-virt/index.html) |
-| Virtuelle Maschine | ARM64 (`aarch64`) | [Herunterladen](https://artifacts.teamsbc.net/main/46/aarch64/teamsbc-lhotse-virt/index.html) | [Herunterladen](https://artifacts.teamsbc.net/main/46/aarch64/teamsbc-makalu-virt/index.html) |
+| Platine / virtuelle Maschine | Architektur | Download |
+| --- | --- | --- |
+| Raspberry Pi 4 | ARM64 (`aarch64`) | [Herunterladen](https://artifacts.teamsbc.net/main/46/aarch64/teamsbc-makalu-rpi4/index.html) |
+| Raspberry Pi 5 | ARM64 (`aarch64`) | [Herunterladen](https://artifacts.teamsbc.net/main/46/aarch64/teamsbc-makalu-rpi5/index.html) |
+| Virtuelle Maschine | x86-64 (`x86_64`) | [Herunterladen](https://artifacts.teamsbc.net/main/46/x86_64/teamsbc-makalu-virt/index.html) |
+| Virtuelle Maschine | ARM64 (`aarch64`) | [Herunterladen](https://artifacts.teamsbc.net/main/46/aarch64/teamsbc-makalu-virt/index.html) |
 
 Virtuelle Maschinen benötigen UEFI-Firmware und ein Abbild, das zu ihrer
 Architektur passt. Verwende andernfalls das Abbild für die konkrete Platine,
