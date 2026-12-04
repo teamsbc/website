@@ -10,14 +10,14 @@ Choose your board or virtual machine and its architecture below.
 
 ## Supported boards and virtual machines
 
-The links below open the download directories for experimental TeamSBC 46 images.
+The links below open the download directories for experimental TeamSBC images.
 
 | Board / virtual machine | Architecture | Download |
 | --- | --- | --- |
-| Raspberry Pi 4 | ARM64 (`aarch64`) | [Download](https://artifacts.teamsbc.net/main/46/aarch64/teamsbc-makalu-rpi4/index.html) |
-| Raspberry Pi 5 | ARM64 (`aarch64`) | [Download](https://artifacts.teamsbc.net/main/46/aarch64/teamsbc-makalu-rpi5/index.html) |
-| Virtual machine | x86-64 (`x86_64`) | [Download](https://artifacts.teamsbc.net/main/46/x86_64/teamsbc-makalu-virt/index.html) |
-| Virtual machine | ARM64 (`aarch64`) | [Download](https://artifacts.teamsbc.net/main/46/aarch64/teamsbc-makalu-virt/index.html) |
+| Raspberry Pi 4 | ARM64 (`aarch64`) | [Download](https://artifacts.teamsbc.net/main/aarch64/teamsbc-makalu-rpi4/index.html) |
+| Raspberry Pi 5 | ARM64 (`aarch64`) | [Download](https://artifacts.teamsbc.net/main/aarch64/teamsbc-makalu-rpi5/index.html) |
+| Virtual machine | x86-64 (`x86_64`) | [Download](https://artifacts.teamsbc.net/main/x86_64/teamsbc-makalu-virt/index.html) |
+| Virtual machine | ARM64 (`aarch64`) | [Download](https://artifacts.teamsbc.net/main/aarch64/teamsbc-makalu-virt/index.html) |
 
 Virtual machines require UEFI firmware and an image matching their architecture. Otherwise
 use the image that's specific to the board you want to run on.

@@ -10,14 +10,14 @@ Choisissez ci-dessous une carte ou une machine virtuelle et son architecture.
 
 ## Cartes et machines virtuelles prises en charge {#supported-boards-and-virtual-machines}
 
-Les liens ci-dessous ouvrent les répertoires de téléchargement des images expérimentales de TeamSBC 46.
+Les liens ci-dessous ouvrent les répertoires de téléchargement des images expérimentales de TeamSBC.
 
 | Carte / machine virtuelle | Architecture | Téléchargement |
 | --- | --- | --- |
-| Raspberry Pi 4 | ARM64 (`aarch64`) | [Télécharger](https://artifacts.teamsbc.net/main/46/aarch64/teamsbc-makalu-rpi4/index.html) |
-| Raspberry Pi 5 | ARM64 (`aarch64`) | [Télécharger](https://artifacts.teamsbc.net/main/46/aarch64/teamsbc-makalu-rpi5/index.html) |
-| Machine virtuelle | x86-64 (`x86_64`) | [Télécharger](https://artifacts.teamsbc.net/main/46/x86_64/teamsbc-makalu-virt/index.html) |
-| Machine virtuelle | ARM64 (`aarch64`) | [Télécharger](https://artifacts.teamsbc.net/main/46/aarch64/teamsbc-makalu-virt/index.html) |
+| Raspberry Pi 4 | ARM64 (`aarch64`) | [Télécharger](https://artifacts.teamsbc.net/main/aarch64/teamsbc-makalu-rpi4/index.html) |
+| Raspberry Pi 5 | ARM64 (`aarch64`) | [Télécharger](https://artifacts.teamsbc.net/main/aarch64/teamsbc-makalu-rpi5/index.html) |
+| Machine virtuelle | x86-64 (`x86_64`) | [Télécharger](https://artifacts.teamsbc.net/main/x86_64/teamsbc-makalu-virt/index.html) |
+| Machine virtuelle | ARM64 (`aarch64`) | [Télécharger](https://artifacts.teamsbc.net/main/aarch64/teamsbc-makalu-virt/index.html) |
 
 Les machines virtuelles nécessitent un micrologiciel UEFI et une image correspondant
 à leur architecture. Sinon, utilisez l’image spécifique à la carte sur laquelle

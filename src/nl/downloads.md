@@ -10,14 +10,14 @@ Kies hieronder een apparaat of virtuele machine en de bijbehorende architectuur.
 
 ## Ondersteunde apparaten en virtuele machines {#supported-boards-and-virtual-machines}
 
-De onderstaande links openen de downloadmappen voor experimentele TeamSBC 46-images.
+De onderstaande links openen de downloadmappen voor experimentele TeamSBC-images.
 
 | Apparaat / virtuele machine | Architectuur | Download |
 | --- | --- | --- |
-| Raspberry Pi 4 | ARM64 (`aarch64`) | [Download](https://artifacts.teamsbc.net/main/46/aarch64/teamsbc-makalu-rpi4/index.html) |
-| Raspberry Pi 5 | ARM64 (`aarch64`) | [Download](https://artifacts.teamsbc.net/main/46/aarch64/teamsbc-makalu-rpi5/index.html) |
-| Virtuele machine | x86-64 (`x86_64`) | [Download](https://artifacts.teamsbc.net/main/46/x86_64/teamsbc-makalu-virt/index.html) |
-| Virtuele machine | ARM64 (`aarch64`) | [Download](https://artifacts.teamsbc.net/main/46/aarch64/teamsbc-makalu-virt/index.html) |
+| Raspberry Pi 4 | ARM64 (`aarch64`) | [Download](https://artifacts.teamsbc.net/main/aarch64/teamsbc-makalu-rpi4/index.html) |
+| Raspberry Pi 5 | ARM64 (`aarch64`) | [Download](https://artifacts.teamsbc.net/main/aarch64/teamsbc-makalu-rpi5/index.html) |
+| Virtuele machine | x86-64 (`x86_64`) | [Download](https://artifacts.teamsbc.net/main/x86_64/teamsbc-makalu-virt/index.html) |
+| Virtuele machine | ARM64 (`aarch64`) | [Download](https://artifacts.teamsbc.net/main/aarch64/teamsbc-makalu-virt/index.html) |
 
 Virtuele machines hebben UEFI-firmware nodig en een image die bij hun
 architectuur past. Gebruik anders de image die specifiek is voor het apparaat

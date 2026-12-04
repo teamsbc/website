@@ -10,14 +10,14 @@ Níže vyberte desku nebo virtuální stroj a jeho architekturu.
 
 ## Podporované desky a virtuální stroje {#supported-boards-and-virtual-machines}
 
-Následující odkazy otevřou adresáře ke stažení experimentálních obrazů TeamSBC 46.
+Následující odkazy otevřou adresáře ke stažení experimentálních obrazů TeamSBC.
 
 | Deska / virtuální stroj | Architektura | Stažení |
 | --- | --- | --- |
-| Raspberry Pi 4 | ARM64 (`aarch64`) | [Stáhnout](https://artifacts.teamsbc.net/main/46/aarch64/teamsbc-makalu-rpi4/index.html) |
-| Raspberry Pi 5 | ARM64 (`aarch64`) | [Stáhnout](https://artifacts.teamsbc.net/main/46/aarch64/teamsbc-makalu-rpi5/index.html) |
-| Virtuální stroj | x86-64 (`x86_64`) | [Stáhnout](https://artifacts.teamsbc.net/main/46/x86_64/teamsbc-makalu-virt/index.html) |
-| Virtuální stroj | ARM64 (`aarch64`) | [Stáhnout](https://artifacts.teamsbc.net/main/46/aarch64/teamsbc-makalu-virt/index.html) |
+| Raspberry Pi 4 | ARM64 (`aarch64`) | [Stáhnout](https://artifacts.teamsbc.net/main/aarch64/teamsbc-makalu-rpi4/index.html) |
+| Raspberry Pi 5 | ARM64 (`aarch64`) | [Stáhnout](https://artifacts.teamsbc.net/main/aarch64/teamsbc-makalu-rpi5/index.html) |
+| Virtuální stroj | x86-64 (`x86_64`) | [Stáhnout](https://artifacts.teamsbc.net/main/x86_64/teamsbc-makalu-virt/index.html) |
+| Virtuální stroj | ARM64 (`aarch64`) | [Stáhnout](https://artifacts.teamsbc.net/main/aarch64/teamsbc-makalu-virt/index.html) |
 
 Virtuální stroje vyžadují firmware UEFI a obraz odpovídající jejich architektuře.
 V ostatních případech použijte obraz určený pro konkrétní desku, na které chcete

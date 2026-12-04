@@ -10,14 +10,14 @@ TeamSBC предоставляет образы для Raspberry Pi 4, Raspberry
 
 ## Поддерживаемые платы и виртуальные машины {#supported-boards-and-virtual-machines}
 
-Ссылки ниже открывают каталоги с экспериментальными образами TeamSBC 46.
+Ссылки ниже открывают каталоги с экспериментальными образами TeamSBC.
 
 | Плата / виртуальная машина | Архитектура | Загрузка |
 | --- | --- | --- |
-| Raspberry Pi 4 | ARM64 (`aarch64`) | [Скачать](https://artifacts.teamsbc.net/main/46/aarch64/teamsbc-makalu-rpi4/index.html) |
-| Raspberry Pi 5 | ARM64 (`aarch64`) | [Скачать](https://artifacts.teamsbc.net/main/46/aarch64/teamsbc-makalu-rpi5/index.html) |
-| Виртуальная машина | x86-64 (`x86_64`) | [Скачать](https://artifacts.teamsbc.net/main/46/x86_64/teamsbc-makalu-virt/index.html) |
-| Виртуальная машина | ARM64 (`aarch64`) | [Скачать](https://artifacts.teamsbc.net/main/46/aarch64/teamsbc-makalu-virt/index.html) |
+| Raspberry Pi 4 | ARM64 (`aarch64`) | [Скачать](https://artifacts.teamsbc.net/main/aarch64/teamsbc-makalu-rpi4/index.html) |
+| Raspberry Pi 5 | ARM64 (`aarch64`) | [Скачать](https://artifacts.teamsbc.net/main/aarch64/teamsbc-makalu-rpi5/index.html) |
+| Виртуальная машина | x86-64 (`x86_64`) | [Скачать](https://artifacts.teamsbc.net/main/x86_64/teamsbc-makalu-virt/index.html) |
+| Виртуальная машина | ARM64 (`aarch64`) | [Скачать](https://artifacts.teamsbc.net/main/aarch64/teamsbc-makalu-virt/index.html) |
 
 Для виртуальных машин требуется прошивка UEFI и образ, соответствующий их
 архитектуре. В остальных случаях используйте образ для конкретной платы,
